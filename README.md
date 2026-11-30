@@ -192,15 +192,52 @@ VeriFactu RAG Chatbot bridges the gap between complex legal/technical documents 
 
 `FastAPI` `Astro` `LangChain` `Chroma DB` `Google Gemini` · *Chatbot + RAG*
 
+</div>
+
+</details>
+
+<br>
+
+<!-- Open Source & Community Section -->
+<details open>
+<summary><h3>Open Source & Community</h3></summary>
+<br>
+
+<div align="center">
+
+## 🧩 Open Source
+
+**[MudBlazor](https://github.com/MudBlazor/MudBlazor)** · Material Design component library for Blazor
+
+[![Merged](https://img.shields.io/badge/PR_%2313455-merged-8957E5?style=flat-square&logo=github)](https://github.com/MudBlazor/MudBlazor/pull/13455)
+
+Bug fix for `MudDatePicker` and `MudDateRangePicker`: `StartMonth` was ignored on the first render in Static mode. The displayed month is now initialised in `OnInitialized` instead of `OnAfterRenderAsync`, with unit tests for both pickers. Merged into MudBlazor in July 2026.
+
+`C#` `Blazor` `.NET` · *Open Source*
+
+
+## 🗺️ Hackathons
+
+**[Hack the Map](https://github.com/codingisads/hack-the-map)** · Arrels Fundació · Barcelona, November 2026 · [![Live demo](https://img.shields.io/badge/demo-live-E6A8D7?style=flat-square)](https://hack-the-map.onrender.com/map)
+
+One-day hackathon with Arrels Fundació, an organisation supporting people experiencing homelessness in Barcelona. As a team of three, we built a Django web app with a staff backoffice to manage social resources, idempotent Excel imports with a change history, a review flow for public update proposals, and an accessible public map to find nearby resources.
+
+`Python` `Django` `Leaflet` `OpenStreetMap` `Render` · *Team project + Social impact*
+
 ---
+
+</div>
 
 </details>
 
 <br>
 
 <!-- Connect With Me Section -->
-<details>
-<summary><h3>Connect With Me</h3></summary>
+<div align="center">
+
+### Connect With Me
+
+</div>
 <br>
 
 <div align="center">
@@ -216,8 +253,6 @@ VeriFactu RAG Chatbot bridges the gap between complex legal/technical documents 
 </a>
 
 </div>
-
-</details>
 
 <br>
 
