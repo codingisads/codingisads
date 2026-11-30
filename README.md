@@ -56,9 +56,10 @@ Focusing my career path and continuous learning toward **Cloud Architecture, Art
 <tr>
 <td align="center" width="25%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" width="60"/>
-<br><b>.NET & C#</b>
+<br><b>.NET, C# & Blazor</b>
 <br><img src="https://img.shields.io/badge/-Backend-512BD4?style=flat&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/-Blazor-512BD4?style=flat&logo=blazor&logoColor=white"/>
 </td>
 <td align="center" width="25%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="60"/>
